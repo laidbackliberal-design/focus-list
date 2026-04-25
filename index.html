@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Focus List</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <h1>Focus List</h1>
+    <p class="subtitle">Three things. Do them today.</p>
+
+    <form id="add-form">
+      <input
+        id="task-input"
+        type="text"
+        placeholder="What's one thing you want to finish?"
+        autocomplete="off"
+        required
+      />
+      <button type="submit">Add</button>
+    </form>
+
+    <ul id="task-list"></ul>
+
+    <p id="empty-state">No tasks yet. Add one above.</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
